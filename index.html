@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 8 Assignment Solutions</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+    }
+
+    .task-card {
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 15px 20px;
+      margin-bottom: 20px;
+      background-color: #f9f9f9;
+    }
+
+    button {
+      padding: 6px 12px;
+      margin-right: 5px;
+      cursor: pointer;
+    }
+
+    input {
+      padding: 6px;
+      margin-right: 5px;
+      margin-bottom: 5px;
+    }
+
+    .box {
+      width: 200px;
+      height: 80px;
+      border: 1px solid #333;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Module 8 - DOM Tasks</h1>
+
+   Task 1
+  <div class="task-card">
+    <h3>Task 1: Change Text</h3>
+    <h1 id="heading-1">Old Text</h1>
+    <button id="btn-1">Change Text</button>
+  </div>
+
+   Task 2
+  <div class="task-card">
+    <h3>Task 2: Change Paragraph</h3>
+    <p id="para-2">I am learning JavaScript.</p>
+    <button id="btn-2">Change Paragraph</button>
+  </div>
+
+   Task 3
+  <div class="task-card">
+    <h3>Task 3: Show & Hide</h3>
+    <p id="para-3">This text will show or hide.</p>
+    <button id="show-btn-3">Show</button>
+    <button id="hide-btn-3">Hide</button>
+  </div>
+
+   Task 4
+  <div class="task-card">
+    <h3>Task 4: Change Background Color</h3>
+    <div id="box-4" class="box">Color Box</div>
+    <button id="btn-4">Change Color</button>
+  </div>
+
+   Task 5
+  <div class="task-card">
+    <h3>Task 5: Increase Number</h3>
+    <p id="num-5">0</p>
+    <button id="btn-5">Increase</button>
+  </div>
+
+   Task 6
+  <div class="task-card">
+    <h3>Task 6: Decrease Number</h3>
+    <p id="num-6">10</p>
+    <button id="btn-6">Decrease</button>
+  </div>
+
+   Task 7
+  <div class="task-card">
+    <h3>Task 7: Counter</h3>
+    <h2 id="counter-display">0</h2>
+    <button id="inc-7">Increase</button>
+    <button id="dec-7">Decrease</button>
+    <button id="reset-7">Reset</button>
+  </div>
+
+   Task 8
+  <div class="task-card">
+    <h3>Task 8: Input Value Show</h3>
+    <input type="text" id="input-8" placeholder="Enter your name">
+    <button id="btn-8">Submit</button>
+    <p id="out-8"></p>
+  </div>
+
+   Task 9
+  <div class="task-card">
+    <h3>Task 9: Change Image</h3>
+    <img id="img-9" src="image/picture_2.jpg" alt="Image" width="150"><br><br>
+    <button id="btn-9">Change Image</button>
+  </div>
+
+   Task 10
+  <div class="task-card">
+    <h3>Task 10: Change Text Color</h3>
+    <p id="para-10">This text color will change.</p>
+    <button id="btn-10">Change Color</button>
+  </div>
+
+   Task 11
+  <div class="task-card">
+    <h3>Task 11: Simple Login Check</h3>
+    <input type="text" id="user-11" placeholder="Username"><br>
+    <input type="password" id="pass-11" placeholder="Password"><br>
+    <button id="btn-11">Login</button>
+    <p id="msg-11"></p>
+  </div>
+
+   Task 12
+  <div class="task-card">
+    <h3>Task 12: Age Check</h3>
+    <input type="number" id="age-12" placeholder="Enter your age">
+    <button id="btn-12">Check</button>
+    <p id="msg-12"></p>
+  </div>
+
+   Task 13
+  <div class="task-card">
+    <h3>Task 13: Add Two Numbers</h3>
+    <input type="number" id="num1-13" placeholder="Number 1">
+    <input type="number" id="num2-13" placeholder="Number 2">
+    <button id="btn-13">Add</button>
+    <p id="msg-13"></p>
+  </div>
+
+   Task 14
+  <div class="task-card">
+    <h3>Task 14: Even or Odd</h3>
+    <input type="number" id="num-14" placeholder="Enter number">
+    <button id="btn-14">Check</button>
+    <p id="msg-14"></p>
+  </div>
+
+   Task 15
+  <div class="task-card">
+    <h3>Task 15: Simple To-Do List</h3>
+    <input type="text" id="input-15" placeholder="Enter task">
+    <button id="btn-15">Add Task</button>
+    <ul id="list-15"></ul>
+  </div>
+
+  
+  <script>
+    // Task 1
+    document.getElementById('btn-1').addEventListener('click', () => {
+      document.getElementById('heading-1').innerText = "Hello JavaScript";
+    });
+
+    // Task 2
+    document.getElementById('btn-2').addEventListener('click', () => {
+      document.getElementById('para-2').innerText = "I love JavaScript.";
+    });
+
+    // Task 3
+    const para3 = document.getElementById('para-3');
+    document.getElementById('show-btn-3').addEventListener('click', () => {
+      para3.style.display = 'block';
+    });
+    document.getElementById('hide-btn-3').addEventListener('click', () => {
+      para3.style.display = 'none';
+    });
+
+    // Task 4
+    document.getElementById('btn-4').addEventListener('click', () => {
+      document.getElementById('box-4').style.backgroundColor = 'lightblue';
+    });
+
+    // Task 5
+    let count5 = 0;
+    document.getElementById('btn-5').addEventListener('click', () => {
+      count5++;
+      document.getElementById('num-5').innerText = count5;
+    });
+
+    // Task 6
+    let count6 = 10;
+    document.getElementById('btn-6').addEventListener('click', () => {
+      count6--;
+      document.getElementById('num-6').innerText = count6;
+    });
+
+    // Task 7
+    let counter = 0;
+    const counterDisplay = document.getElementById('counter-display');
+    document.getElementById('inc-7').addEventListener('click', () => {
+      counter++;
+      counterDisplay.innerText = counter;
+    });
+    document.getElementById('dec-7').addEventListener('click', () => {
+      counter--;
+      counterDisplay.innerText = counter;
+    });
+    document.getElementById('reset-7').addEventListener('click', () => {
+      counter = 0;
+      counterDisplay.innerText = counter;
+    });
+
+    // Task 8
+    document.getElementById('btn-8').addEventListener('click', () => {
+      const val = document.getElementById('input-8').value;
+      document.getElementById('out-8').innerText = "Hello " + val;
+    });
+
+    // Task 9
+    document.getElementById('btn-9').addEventListener('click', () => {
+      document.getElementById('img-9').src = "image/picture_1.jpg";
+    });
+
+    // Task 10
+    document.getElementById('btn-10').addEventListener('click', () => {
+      document.getElementById('para-10').style.color = 'blue';
+    });
+
+    // Task 11
+    document.getElementById('btn-11').addEventListener('click', () => {
+      const u = document.getElementById('user-11').value;
+      const p = document.getElementById('pass-11').value;
+      const msg = document.getElementById('msg-11');
+      if (u === 'admin' && p === '1234') {
+        msg.innerText = "Login Successful";
+        msg.style.color = "green";
+      } else {
+        msg.innerText = "Invalid Username or Password";
+        msg.style.color = "red";
+      }
+    });
+
+    // Task 12
+    document.getElementById('btn-12').addEventListener('click', () => {
+      const age = parseInt(document.getElementById('age-12').value);
+      const msg = document.getElementById('msg-12');
+      if (age >= 18) {
+        msg.innerText = "You can vote.";
+      } else {
+        msg.innerText = "You cannot vote.";
+      }
+    });
+
+    // Task 13
+    document.getElementById('btn-13').addEventListener('click', () => {
+      const n1 = Number(document.getElementById('num1-13').value);
+      const n2 = Number(document.getElementById('num2-13').value);
+      document.getElementById('msg-13').innerText = "Result = " + (n1 + n2);
+    });
+
+    // Task 14
+    document.getElementById('btn-14').addEventListener('click', () => {
+      const num = parseInt(document.getElementById('num-14').value);
+      const msg = document.getElementById('msg-14');
+      if (num % 2 === 0) {
+        msg.innerText = num + " is Even";
+      } else {
+        msg.innerText = num + " is Odd";
+      }
+    });
+
+    // Task 15
+    document.getElementById('btn-15').addEventListener('click', () => {
+      const inp = document.getElementById('input-15');
+      const val = inp.value.trim();
+      if (val !== "") {
+        const li = document.createElement('li');
+        li.innerText = val;
+        document.getElementById('list-15').appendChild(li);
+        inp.value = "";
+      }
+    });
+
+  </script>
+
+</body>
+
+</html>
